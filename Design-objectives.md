@@ -7,14 +7,11 @@
 ## Prioritize the identified design objectives
 
 
-Goals|Automatic|Affordable|Portable|Sort and store|score
--|-
+| Goals | Automatic | Affordable | Portable | Sort and store | score |
+| :---: | :-------- | :--------- | :------- | :------------- | :---- |
 Automatic|***|1|1|0|2
--|-
 Affordable|0|***|1|0|1
--|-
 Portable|0|0|***|0|0
--|-
 Sort and store|1|1|1|***|3
 
 ## Rank the objectives in order of decreasing value of importance and the list is 
